@@ -3,3 +3,8 @@ Dobrodošli na Aura-app wiki (ovdje su prikazi nekih dijelova projekta i dokaza 
 <img width="1386" height="494" alt="image" src="https://github.com/user-attachments/assets/cd823cfd-1320-478f-a8c9-6456e049e689" />
 Na ovoj slici vidimo da je JWT token generiran i da je korisnik uspješno zapisan ubazu, stoga registracija radi.
 
+
+
+<img width="1388" height="502" alt="image" src="https://github.com/user-attachments/assets/ef876fa5-bd0f-4911-b1c2-755974799e1e" />
+Na ovoj slici vidimo da i login radi.
+
